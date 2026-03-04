@@ -9,8 +9,8 @@ import closeIcon from "../../images/closeIcon.png";
 
 let socket;
 
-// Local: backend on port 2000. Production: use your deployed server URL
-const ENDPOINT = process.env.REACT_APP_SOCKET_URL || "https://4dthmg3d-2000.asse.devtunnels.ms";
+
+const ENDPOINT = 'https://chat-app-backend-zeta-topaz.vercel.app/';
 
 const Chat = () => {
     const location = useLocation();
