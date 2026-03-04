@@ -54,7 +54,7 @@ const Chat = () => {
             socket.disconnect();
             socket.off();
         }
-    }, [])
+    }, [user])
 
     useEffect(() => {
         if (!socket) return;
